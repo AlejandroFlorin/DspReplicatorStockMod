@@ -1,0 +1,9 @@
+{
+  "name": "ReplicatorStock",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/AlejandroFlorin/DspReplicatorStockMod",
+  "description": "Shows how many of each ingredient you're carrying in the replicator's recipe diagram, so you know when parts have to be made first.",
+  "dependencies": [
+    "xiaoye97-BepInEx-5.4.17"
+  ]
+}
